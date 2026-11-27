@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kopuru Venkata Siva, frontend web developer.">
+  <title>Kopuru Venkata Siva | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home">Siva<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Kopuru Venkata <span>Siva</span></h1>
+        <h2>Frontend Web Developer</h2>
+        <p class="intro">A B.Com (Computer Applications) graduate interested in building useful, user-friendly web experiences with HTML, CSS, JavaScript and React.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/kopuru-venkata-siva-26093b2b0/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/sivakopuru002-bit" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.naukri.com/mnjuser/profile" target="_blank" rel="noopener">Naukri ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="profile-photo" src="assets/profile.png" alt="Kopuru Venkata Siva">
+        <div class="visual-caption"><strong>Web Development</strong><span>Learning • Building • Improving</span></div>
+      </div>
+    </section>
+
+    <section class="section soft" id="about">
+      <div class="container">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-card">
+          <p>I am a motivated B.Com (Computer Applications) graduate from Government Degree College, Paderu (Andhra University). I have hands-on experience and learning exposure in frontend web development using HTML, CSS, JavaScript and React. I am looking for an entry-level IT or web development opportunity where I can apply my skills, continue learning and contribute to a team.</p>
+          <div class="about-facts">
+            <div><small>Education</small><strong>B.Com – Computer Applications</strong></div>
+            <div><small>College</small><strong>Government Degree College, Paderu</strong></div>
+            <div><small>Graduation</small><strong>2022</strong></div>
+            <div><small>Location</small><strong>Visakhapatnam, Andhra Pradesh</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web Technologies</h3><p>HTML · CSS · JavaScript · React · Bootstrap</p></article>
+        <article class="skill-card"><div class="skill-icon">Py</div><h3>Programming</h3><p>Python (Basics) · Node.js</p></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Tools</h3><p>Git · GitHub · VS Code · Postman · Netlify · Render</p></article>
+        <article class="skill-card"><div class="skill-icon">AI</div><h3>Other Concepts</h3><p>Basics of AI, ML, DL, chatbots, RAG and LLM concepts</p></article>
+      </div>
+    </section>
+
+    <section class="section soft" id="projects">
+      <div class="container">
+        <p class="eyebrow">SOME THINGS I'VE WORKED ON</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-number">01</div><h3>Smart Hospital Website</h3><p>A website presenting hospital services and information to patients.</p><span class="tag">Web Development</span></article>
+          <article class="project-card"><div class="project-number">02</div><h3>School Attendance System</h3><p>A system designed to record and manage student attendance for a school.</p><span class="tag">Web Application</span></article>
+          <article class="project-card"><div class="project-number">03</div><h3>Lawyer Website</h3><p>A professional website showcasing a lawyer's services and contact details.</p><span class="tag">Website</span></article>
+          <article class="project-card"><div class="project-number">04</div><h3>E-commerce Website</h3><p>A shopping website concept designed to make browsing and buying products easier.</p><span class="tag">E-commerce</span></article>
+        </div>
+        <p class="note">Project descriptions are based on the information in my resume. Demo and source-code links can be added when available.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="contact-card">
+        <div><small>Email</small><a href="mailto:sivakopuru002@gmail.com">sivakopuru002@gmail.com</a></div>
+        <div><small>Phone</small><a href="tel:8247287256">8247287256</a></div>
+        <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/kopuru-venkata-siva-26093b2b0/" target="_blank" rel="noopener">View LinkedIn Profile ↗</a></div>
+        <div><small>GitHub</small><a href="https://github.com/sivakopuru002-bit" target="_blank" rel="noopener">View GitHub Profile ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Kopuru Venkata Siva</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
